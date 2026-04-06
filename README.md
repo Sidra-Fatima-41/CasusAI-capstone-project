@@ -25,7 +25,7 @@ npm install
 npm start
 ```
 
-The app opens automatically at **http://localhost:3000**
+https://casus-ai-capstone-project.vercel.app/
 
 ---
 
